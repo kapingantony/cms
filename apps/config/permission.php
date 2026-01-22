@@ -1,24 +1,57 @@
-CREATE TABLE roles (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(50) UNIQUE NOT NULL
-);
+<?php
 
-CREATE TABLE permissions (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100) UNIQUE NOT NULL
-);
+$permissions = [
 
-CREATE TABLE role_permissions (
-    role_id INT,
-    permission_id INT,
-    FOREIGN KEY (role_id) REFERENCES roles(id),
-    FOREIGN KEY (permission_id) REFERENCES permissions(id)
-);
+    // ===== SUPER ADMIN PERMISSIONS =====
+    ROLE_SUPER_ADMIN => [
+        'system.manage',
+        'system.security',
+        'system.settings',
+        'system.backup',
+        'system.restore',
+        'system.logs',
 
-CREATE TABLE users (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100),
-    email VARCHAR(100),
-    role_id INT,
-    FOREIGN KEY (role_id) REFERENCES roles(id)
-);
+        'users.create',
+        'users.update',
+        'users.delete',
+        'users.assign_roles',
+
+        'content.create',
+        'content.update',
+        'content.publish',
+        'content.delete',
+
+        'database.manage',
+        'server.manage',
+        'system.ai',
+    ],
+
+    // ===== ADMIN PERMISSIONS =====
+    ROLE_ADMIN => [
+        'content.create',
+        'content.update',
+        'content.publish',
+        'content.delete',
+
+        'media.upload',
+        'media.delete',
+
+        'users.create',
+        'users.update',
+        'users.block',
+
+        'seo.manage',
+        'analytics.view',
+        'ai.use',
+    ],
+
+    // ===== USER PERMISSIONS =====
+    ROLE_USER => [
+        'content.create',
+        'content.update_own',
+        'content.view',
+
+        'profile.update',
+        'comment.create'
+    ]
+];

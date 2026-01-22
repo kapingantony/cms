@@ -1,24 +1,52 @@
-CREATE TABLE roles (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(50) UNIQUE NOT NULL
-);
+<?php
+class Database
+{
+    private static $instance = null;
+    private $connection;
 
-CREATE TABLE permissions (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100) UNIQUE NOT NULL
-);
+    // Database credentials (from config)
+    private $host;
+    private $dbname;
+    private $username;
+    private $password;
 
-CREATE TABLE role_permissions (
-    role_id INT,
-    permission_id INT,
-    FOREIGN KEY (role_id) REFERENCES roles(id),
-    FOREIGN KEY (permission_id) REFERENCES permissions(id)
-);
+    // Constructor is private (Singleton pattern)
+    private function __construct()
+    {
+        $config = require __DIR__ . '/../config/database.php';
 
-CREATE TABLE users (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100),
-    email VARCHAR(100),
-    role_id INT,
-    FOREIGN KEY (role_id) REFERENCES roles(id)
-);
+        $this->host     = $config['host'];
+        $this->dbname   = $config['cms'];
+        $this->username = $config['root'];
+        $this->password = $config[''];
+
+        try {
+            $this->connection = new PDO(
+                "mysql:host={$this->host};cms={$this->dbname};charset=utf8mb4",
+                $this->username,
+                $this->password,
+                [
+                    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+                ]
+            );
+        } catch (PDOException $e) {
+            die("Database connection failed: " . $e->getMessage());
+        }
+    }
+
+    // Get single instance
+    public static function getInstance()
+    {
+        if (self::$instance === null) {
+            self::$instance = new Database();
+        }
+        return self::$instance;
+    }
+
+    // Get PDO connection
+    public function getConnection()
+    {
+        return $this->connection;
+    }
+}
