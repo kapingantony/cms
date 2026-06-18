@@ -3,36 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PAM | Home</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>PAM Company</title>
+    <!-- Icons & Fonts -->
+     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+
 </head>
 <body>
-    <!-- Header & Navigation -->
-    <header class="header">
+    <!-- Header -->
+    <header>
         <div class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <!-- <i class="fas fa-code"></i> -->
-                    PAM COMPANY LIMITED
-                </a>
-            </div>
-
-            <nav class="navbar">
-                <ul class="nav-menu">
-                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+            <div class="header-content">
+                <a href="#" class="logo">PAM<span>Company</span></a>
+                
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
                     <li><a href="#"><i class="fas fa-info-circle"></i> About</a></li>
                     <li><a href="#"><i class="fas fa-briefcase"></i> Services</a></li>
-                    <!-- <li><a href="#"><i class="fas fa-images"></i> Portfolio</a></li> -->
                     <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
                 </ul>
-            </nav>
-
-            <div class="mobile-toggle">
-                <i class="fas fa-bars"></i>
             </div>
         </div>
     </header>
@@ -41,97 +36,72 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Build Amazing Websites</h1>
-                <p class="hero-text">
-                    A clean, modern template built with HTML & CSS. 
-                    Perfect for learning web development fundamentals.
-                </p>
+                <h1>Create Amazing Digital Experiences</h1>
+                <p>We build beautiful, responsive websites that help businesses grow. Simple, modern, and effective solutions tailored for you.</p>
                 <div class="hero-buttons">
                     <a href="#" class="btn btn-primary">Get Started</a>
-                    <a href="#" class="btn btn-secondary">Learn More</a>
+                    <a href="#" class="btn btn-secondary">View Our Work</a>
                 </div>
-            </div>
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
-                     alt="Coding on laptop">
             </div>
         </div>
     </section>
 
-    <!-- Features Section -->
+    <!-- Features -->
     <section class="features">
         <div class="container">
             <h2 class="section-title">Why Choose Us</h2>
-            <p class="section-subtitle">We provide the best solutions for your web projects</p>
+            <p class="section-subtitle">We deliver exceptional results with every project</p>
             
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-laptop-code"></i>
+                        <i class="fas fa-mobile-alt"></i>
                     </div>
-                    <h3>Responsive Design</h3>
-                    <p>Looks great on all devices from mobile to desktop computers.</p>
+                    <h3>Mobile First Design</h3>
+                    <p>Every website we create works perfectly on all devices, starting with mobile.</p>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-bolt"></i>
+                        <i class="fas fa-rocket"></i>
                     </div>
-                    <h3>Fast Loading</h3>
-                    <p>Optimized code and assets for the best performance.</p>
+                    <h3>Fast Performance</h3>
+                    <p>Optimized websites that load quickly and provide smooth user experiences.</p>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <i class="fas fa-shield-alt"></i>
+                        <i class="fas fa-handshake"></i>
                     </div>
-                    <h3>Secure</h3>
-                    <p>Built with security best practices in mind from the start.</p>
+                    <h3>Expert Support</h3>
+                    <p>Our team is always ready to help you with any questions or needs.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- About -->
     <section class="about">
         <div class="container">
             <div class="about-content">
-                <h2 class="section-title">About This Project</h2>
-                <p>This is a simple yet professional webpage built step by step using only HTML and CSS. We'll later add PHP for backend functionality and JavaScript for interactivity.</p>
+                <h2 class="section-title">About Our Company</h2>
+                <p>We are a team of passionate developers and designers who love creating beautiful, functional websites. Our mission is to make web development accessible and enjoyable for everyone.</p>
                 
-                <div class="about-list">
-                    <div class="about-item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Clean & Modern Design</span>
-                    </div>
-                    <div class="about-item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Fully Responsive Layout</span>
-                    </div>
-                    <div class="about-item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Easy to Customize</span>
-                    </div>
-                    <div class="about-item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Well Documented Code</span>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-col">
-                    <h3>WebProject</h3>
-                    <p>Learning web development one step at a time.</p>
+                    <h3>PAM Company</h3>
+                    <p>Creating beautiful websites with modern technologies and best practices.</p>
                     <div class="social-links">
                         <a href="#"><i class="fab fa-facebook"></i></a>
                         <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin"></i></a>
                     </div>
                 </div>
@@ -139,8 +109,8 @@
                 <div class="footer-col">
                     <h3>Quick Links</h3>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#">About</a></li>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
                         <li><a href="#">Services</a></li>
                         <li><a href="#">Contact</a></li>
                     </ul>
@@ -149,22 +119,51 @@
                 <div class="footer-col">
                     <h3>Contact Info</h3>
                     <ul class="contact-info">
-                        <li><i class="fas fa-map-marker-alt"></i> 123 Web Street, Dev City</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Business Street</li>
                         <li><i class="fas fa-phone"></i> (123) 456-7890</li>
-                        <li><i class="fas fa-envelope"></i> info@pamcompany.com</li>
+                        <li><i class="fas fa-envelope"></i> hello@pamcompany.com</li>
                     </ul>
                 </div>
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year">2024</span> PAM COMPANY LIMITED. All rights reserved. | Designed By Zakaria</p>
+                <p>&copy; <span id="currentYear">2024</span> PAM Company. All rights reserved. | Designed with ❤️</p>
             </div>
         </div>
     </footer>
 
-    <!-- Simple JavaScript for current year -->
+    <!-- Simple JavaScript -->
     <script>
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Update year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
     </script>
 </body>
 </html>
